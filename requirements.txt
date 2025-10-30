@@ -1,0 +1,6 @@
+python-dotenv>=1.0.1
+requests>=2.32.3
+# Optional for nicer CLI
+rich>=13.9.4
+# Local embeddings
+sentence-transformers>=2.2.0
