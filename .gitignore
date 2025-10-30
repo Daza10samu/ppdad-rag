@@ -9,7 +9,6 @@ __pycache__/
 .venv/
 venv/
 .env
-.env.*
 
 # IDE
 .idea/
@@ -21,4 +20,3 @@ venv/
 # Data
 chroma/
 .data/
-outputs/
